@@ -1,3 +1,7 @@
+package decorator;
+
+import factory.DecoratorFactory;
+
 import javax.swing.*;
 import java.awt.*;
 
@@ -38,7 +42,7 @@ public class DecoratorExample extends JFrame {
         }
     }
     public DecoratorExample() {
-        setLayout(new GridLayout(0, 1));
+        setLayout(new GridLayout(0, 1, 0, 50));
         add(new BorderDecorator(new JLabel("Hello!"), Color.RED));
         add(new StrikeoutDecorator(new JLabel("Huhu!"), Color.BLUE));
         add(new BorderDecorator(
